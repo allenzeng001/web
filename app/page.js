@@ -3,7 +3,7 @@ import Sprite from "../components/Sprite";
 
 // Edit this: a short intro about you.
 const intro =
-  "Filler intro: hello, and welcome. This is where a short, professional introduction goes: who you are, what you do, and what you're looking for.";
+  "Hello, and welcome to my website. My name is Allen, I'm a scientist currently located in Madison, WI. This is where I keep some of the projects I have been working on.";
 
 const sections = [
   { href: "/resume", title: "Resume", text: "Filler text: experience and education.", icon: "file" },

@@ -11,7 +11,7 @@ export default function Frame({ children, name }) {
         {children}
         <footer className="sheet-foot">
           <span>{name}</span>
-          <span>Filler footer text</span>
+          <span></span>
         </footer>
       </div>
     </main>

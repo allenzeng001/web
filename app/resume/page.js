@@ -6,10 +6,9 @@ export default function Resume() {
   return (
     <>
       <h1>Resume</h1>
-      <section className="panel">
-        <p>Filler text: a sentence or two introducing your experience. Replace <code>public/resume.pdf</code> with your own PDF to update the file below.</p>
-        <a className="btn" href={site.resumeFile} download>Download resume</a>
-      </section>
+      <p>
+        <a className="btn" href={site.resumeFile} download="Allen_Zeng_Resume.pdf">Download resume</a>
+      </p>
       <section className="panel viewer">
         <iframe src={site.resumeFile} title="Resume preview" />
         <p className="note">Can't see the preview? Use the download button above.</p>

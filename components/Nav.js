@@ -18,9 +18,9 @@ export default function Nav() {
       <div className="nav-inner">
         <Link href="/" className="mark" aria-label="Home">
           <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
-            <rect width="32" height="32" rx="8" fill="#2f5d4e" />
-            <path d="M0 21c8-7 14-6 20-3s9 2 12-1v15H0z" fill="#9fc0ad" />
-            <path d="M0 26c10-6 18-2 32-5v11H0z" fill="#e8f1ea" />
+            <rect width="32" height="32" rx="8" fill="#1f3f77" />
+            <path d="M0 17c4-4 8-4 12 0s8 4 12 0 6-3 8-2v17H0z" fill="#8fa9d6" />
+            <path d="M0 23c4-4 8-4 12 0s8 4 12 0 6-3 8-2v11H0z" fill="#e6edf9" />
           </svg>
         </Link>
         <nav aria-label="Main">

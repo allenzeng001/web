@@ -3,14 +3,14 @@ import Sprite from "../components/Sprite";
 
 // Edit this: a short intro about you.
 const intro =
-  "Hello, and welcome to my website. My name is Allen, I'm a scientist currently located in Madison, WI. This is where I keep some of the projects I have been working on.";
+  "Hi, I'm Allen. Welcome to my website.";
 
 const sections = [
-  { href: "/resume", title: "Resume", text: "Filler text: experience and education.", icon: "file" },
-  { href: "/top-5s", title: "Top 5s", text: "Filler text: a few personal favorites.", icon: "list" },
-  { href: "/projects", title: "Projects", text: "Filler text: selected work to download.", icon: "folder" },
-  { href: "/photography", title: "Photography", text: "Filler text: images I've taken.", icon: "camera" },
-  { href: "/contact", title: "Contact", text: "Filler text: how to reach me.", icon: "mail" },
+  { href: "/resume", title: "Resume", icon: "file" },
+  { href: "/top-5s", title: "Top 5s", icon: "list" },
+  { href: "/projects", title: "Projects", icon: "folder" },
+  { href: "/photography", title: "Photography", icon: "camera" },
+  { href: "/contact", title: "Contact", icon: "mail" },
 ];
 
 export default function Home() {
@@ -21,8 +21,7 @@ export default function Home() {
         <div className="hero-copy">
           <p className="statement">{intro}</p>
           <div className="actions">
-            <Link href="/resume" className="btn">View resume</Link>
-            <Link href="/contact" className="btn secondary">Get in touch</Link>
+            <Link href="/contact" className="btn">Get in touch</Link>
           </div>
         </div>
         <nav aria-label="Pages">
@@ -30,9 +29,8 @@ export default function Home() {
             {sections.map((s) => (
               <li key={s.href}>
                 <Link href={s.href} className="card">
-                  <Sprite name={s.icon} size={26} />
+                  <Sprite name={s.icon} size={44} />
                   <strong>{s.title}</strong>
-                  <span>{s.text}</span>
                 </Link>
               </li>
             ))}

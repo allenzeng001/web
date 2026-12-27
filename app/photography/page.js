@@ -9,7 +9,7 @@ export default function Photography() {
     <>
       <h1>Photography</h1>
       <section className="panel">
-        <p>Filler text: my photography will live on its own site. This page will send you there.</p>
+        <p>My photography lives on its own site. The link below will send you there. Below are a few photos from my site.</p>
         {url ? (
           <a className="btn" href={url} target="_blank" rel="noopener noreferrer">Visit my photography site</a>
         ) : (
@@ -18,7 +18,7 @@ export default function Photography() {
       </section>
       <div className="grid photos" aria-hidden="true">
         {[0, 1, 2, 3, 4, 5].map((i) => (
-          <div key={i} className="frame"><Sprite name={i % 2 ? "star" : "fish"} scale={5} /></div>
+          <div key={i} className="frame"><Sprite name="image" scale={5} /></div>
         ))}
       </div>
     </>
